@@ -250,7 +250,7 @@ class ColorMatrix:
 
         """
 
-        return list(combinations(Band, 2)).index((blue, red))
+        return list(combinations(Band, 2)).index((Band(blue), Band(red)))
 
     @staticmethod
     def array_index_to_bands(i: int) -> tuple[Band, Band]:
